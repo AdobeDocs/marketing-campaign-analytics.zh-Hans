@@ -36,9 +36,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c75532d37a87f39cb61eabd58333b39895cf3a69
+source-git-commit: 1bd2c11ec0744af06004969d95344e421b7884bc
 workflow-type: tm+mt
-source-wordcount: '1329'
+source-wordcount: '1345'
 ht-degree: 0%
 ---
 # 模型概述
@@ -83,6 +83,8 @@ Marketing Campaign Analytics中的模型是一种机器学习模型，用于根�
 * 哪些媒体和营销策略帮助实现了funnel的上层目标。
 * 哪些媒体和营销策略对转化目标产生了间接影响。 funnel模型上方的权重作为下方funnel模型的输入，以赋予相关的媒体和营销策略更高的权重。
 
+在[构建模型](#build-models)时配置完整的funnel建模。
+
 ## 构建模型
 
 要构建模型，请使用选择&#x200B;**[!UICONTROL Open model canvas]**&#x200B;时可用的Marketing Campaign Analytics分步引导式模型配置流程。 有关更多详细信息，请参阅[构建模型](build.md)。
@@ -91,7 +93,7 @@ Marketing Campaign Analytics中的模型是一种机器学习模型，用于根�
 
 要查看当前模型的表格，请在Marketing Campaign Analytics界面中执行以下操作：
 
-1. 从左边栏中选择![FileDataS2](/help/assets/icons2/FileData.svg) **[!UICONTROL Models]**。
+1. 左边栏中的Select ![FileDataS2](/help/assets/icons2/FileData.svg) **[!UICONTROL Models]**。
 
 1. 您会看到当前模型的表。
 
@@ -146,8 +148,8 @@ Marketing Campaign Analytics中的模型是一种机器学习模型，用于根�
 
 要查看模型的见解，请执行以下操作：
 
-1. 从左边栏中选择![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]**。
-1. 选择模型名称。
+1. 左边栏中的Select ![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]**。
+1. Select模型名称。
 
 您被重定向到[模型分析](insights.md)。
 
@@ -155,9 +157,9 @@ Marketing Campaign Analytics中的模型是一种机器学习模型，用于根�
 
 要查看模型的更多详细信息，请执行以下操作：
 
-1. 从左边栏中选择![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]**。
+1. 左边栏中的Select ![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]**。
 
-1. 为模型选择![信息](/help/assets/icons/Info.svg)以显示包含&#x200B;**[!UICONTROL Description]**、**[!UICONTROL Run frequency]**、**[!UICONTROL Last run status]**、**[!UICONTROL Spend share]**&#x200B;等详细信息的弹出窗口。
+1. 用于显示弹出窗口的模型的Select ![信息](/help/assets/icons/Info.svg)，详细信息包括&#x200B;**[!UICONTROL Description]**、**[!UICONTROL Run frequency]**、**[!UICONTROL Last run status]**、**[!UICONTROL Spend share]**&#x200B;等。
 
 
 
@@ -166,9 +168,9 @@ Marketing Campaign Analytics中的模型是一种机器学习模型，用于根�
 
 您可以快速复制模型。
 
-1. 从左边栏中选择![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]**。
+1. 左边栏中的Select ![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]**。
 
-1. 为模型选择![更多](/help/assets/icons/More.svg)，然后从上下文菜单中选择&#x200B;**[!UICONTROL Duplicate]**。
+1. 模型的Select ![更多](/help/assets/icons/More.svg)，并从上下文菜单中选择&#x200B;**[!UICONTROL Duplicate]**。
 
 您将被重定向到创建新模型的步骤，其中提议的名称由附加了&#x200B;**[!UICONTROL (Copy)] (_n_)**&#x200B;的原始模型名称组成。
 
@@ -176,9 +178,9 @@ Marketing Campaign Analytics中的模型是一种机器学习模型，用于根�
 
 您可以编辑模型的名称、描述以及训练和评分计划。
 
-1. 从左边栏中选择![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]**。
+1. 左边栏中的Select ![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]**。
 
-1. 为模型选择![更多](/help/assets/icons/More.svg)，然后从上下文菜单中选择&#x200B;**[!UICONTROL Edit]**。
+1. 模型的Select ![更多](/help/assets/icons/More.svg)，并从上下文菜单中选择&#x200B;**[!UICONTROL Edit]**。
 
    在&#x200B;**[!UICONTROL Edit model]**&#x200B;对话框中：
 
@@ -188,24 +190,24 @@ Marketing Campaign Analytics中的模型是一种机器学习模型，用于根�
 
    * 要启用计划，请启用&#x200B;**[!UICONTROL Enable schedule model training and scoring]**。 您只能为经过训练和评分的模型启用计划。
 
-     1. 选择&#x200B;**[!UICONTROL Scoring frequency]**：
+     1. Select a **[!UICONTROL Scoring frequency]**：
 
         * **[!UICONTROL Daily]**：输入有效的时间（例如`10:00 am`）或使用![时钟](/help/assets/icons/Clock.svg)定义时间。
-        * **[!UICONTROL Weekly]**：选择一周中的某一天并输入有效的时间（例如`10:00 am`）或使用![时钟](/help/assets/icons/Clock.svg)来定义时间。
-        * **[!UICONTROL Monthly]**：从“在每次运行时运行”下拉菜单中选择一个月中的某一天，并输入有效时间（例如`10:00 am`），或使用![时钟](/help/assets/icons/Clock.svg)来定义时间。
+        * **[!UICONTROL Weekly]**： Select每周一天并输入有效时间（例如`10:00 am`）或使用![时钟](/help/assets/icons/Clock.svg)定义时间。
+        * **[!UICONTROL Monthly]**：从“在每次运行时运行”下拉菜单中Select每月日期，并输入有效时间（例如`10:00 am`）或使用![时钟](/help/assets/icons/Clock.svg)定义时间。
 
-     1. 从下拉菜单中选择&#x200B;**[!UICONTROL Training frequency]**： **[!UICONTROL Monthly]**、**[!UICONTROL Quarterly]**、**[!UICONTROL Yearly]**&#x200B;或&#x200B;**[!UICONTROL None]**。
+     1. 从下拉菜单&#x200B;**[!UICONTROL Monthly]**、**[!UICONTROL Quarterly]**、**[!UICONTROL Yearly]**&#x200B;或&#x200B;**[!UICONTROL None]** Select a **[!UICONTROL Training frequency]**。
 
-   * 如果启用了完整funnel模型，则会显示已禁用的启用完整funnel归因。 您无法修改此设置。
+   * 如果启用了完整funnel模型，则会禁用选项&#x200B;**[!UICONTROL Enable full funnel attribution]**。 在模型上启用该选项后，就无法关闭完整的funnel建模。
 
    * 要[使得分数据可用于Customer Journey Analytics](build.md#customer-journey-analytics)，请选择&#x200B;**[!UICONTROL Enable scores for Customer Journey Analytics]**。
 
      为Customer Journey Analytics启用得分后，除非删除模型，否则无法禁用此设置。
 
    * 要更新[粒度分析报告字段](/help/models/build.md#granular-insights-reporting-fields)，请在&#x200B;**[!UICONTROL Granular Insights Reporting Fields]**&#x200B;部分中：
-     1. 从&#x200B;**[!UICONTROL Includes]**&#x200B;下的&#x200B;**[!UICONTROL _选择协调字段_]**&#x200B;中选择一个或多个协调字段。 将选定的协调字段添加到该小组中。
-     1. 选择&#x200B;**[!UICONTROL *协调字段&#x200B;*]**![CrossSize100](/help/assets/icons/CrossSize100.svg)以从包含所选协调字段的容器中删除协调字段。
-     1. 选择&#x200B;**[!UICONTROL Clear all]**&#x200B;以删除所有选定的协调字段。
+     1. Select **[!UICONTROL Includes]**&#x200B;下&#x200B;**[!UICONTROL _Select协调字段_]**&#x200B;中的一个或多个协调字段。 将选定的协调字段添加到该小组中。
+     1. Select **[!UICONTROL *协调字段&#x200B;*]**![CrossSize100](/help/assets/icons/CrossSize100.svg)，用于从包含选定协调字段的容器中删除协调字段。
+     1. Select **[!UICONTROL Clear all]**&#x200B;以删除所有选定的协调字段。
 
      >[!IMPORTANT]
      >应复制任何具有2026年1月12日之前创建的MTA的模型，以启用精细的模型洞察。<br/>
@@ -226,13 +228,13 @@ Marketing Campaign Analytics中的模型是一种机器学习模型，用于根�
 
 要删除模型，请执行以下操作：
 
-1. 从左边栏中选择![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]**。
-1. 为模型选择![更多](/help/assets/icons/More.svg)，然后从上下文菜单中选择&#x200B;**[!UICONTROL Delete]**。 或者，从蓝色操作栏中选择![删除](/help/assets/icons/Delete.svg) **[!UICONTROL Delete]**。
-1. 在&#x200B;**[!UICONTROL Delete model]**&#x200B;确认对话框中选择&#x200B;**[!UICONTROL Delete]**&#x200B;以删除模型。 选择要取消的&#x200B;**[!UICONTROL Cancel]**。
+1. 左边栏中的Select ![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]**。
+1. 模型的Select ![更多](/help/assets/icons/More.svg)，并从上下文菜单中选择&#x200B;**[!UICONTROL Delete]**。 或者，从蓝色操作栏中选择![删除](/help/assets/icons/Delete.svg) **[!UICONTROL Delete]**。
+1. 在&#x200B;**[!UICONTROL Delete model]**&#x200B;确认对话框中Select **[!UICONTROL Delete]**&#x200B;删除模型。 取消Select **[!UICONTROL Cancel]**。
 
 要删除多个模型，请执行以下操作：
 
-1. 选择多个模型。
+1. Select多个模型。
 1. 从蓝色操作栏中，选择![删除](/help/assets/icons/Delete.svg) **[!UICONTROL Delete]**&#x200B;以删除模型。
-1. 在&#x200B;**[!UICONTROL Delete *x *模型]**&#x200B;确认对话框中选择&#x200B;**[!UICONTROL Delete]**&#x200B;以删除模型。 选择要取消的&#x200B;**[!UICONTROL Cancel]**。
+1. 在&#x200B;**[!UICONTROL Delete *x *模型]**&#x200B;确认对话框中，单击Select **[!UICONTROL Delete]**&#x200B;删除模型。 取消Select **[!UICONTROL Cancel]**。
 
